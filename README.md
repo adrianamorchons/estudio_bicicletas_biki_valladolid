@@ -82,3 +82,5 @@ Proyecto integral de **Operations & Supply Chain Analytics, Machine Learning y M
 ## 🗺️ Mapa Interactivo: Simulación de Ruta Real (OSRM + Folium)
 
 <img width="1594" height="932" alt="Simulación de ruta real BIKI Valladolid" src="https://github.com/user-attachments/assets/c11b5e59-6b81-42df-b87f-37654aceb956" />
+
+Figura X: Enrutamiento real calculado mediante OSRM + Folium para el corredor Parquesol – Facultad de Medicina (5,60 km), donde la bicicleta eléctrica alcanza una probabilidad de elección del 98,97 %. 

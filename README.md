@@ -1,4 +1,4 @@
-# 🚲 Optimización de Operaciones, Simulación de Inventario y Viabilidad Financiera: Caso BIKI Valladolid
+# 🚲 Análisis integral y optimización logística de la red BIKI Valladolid
 
 Proyecto integral de **Operations & Supply Chain Analytics, Machine Learning y Modelado Financiero** desarrollado en **Python 3.12**. Tomando como caso de estudio el sistema de movilidad compartida **BIKI de Valladolid** (gestionado por AUVASA), el análisis aborda problemas críticos de cualquier operación tecnológica o logística de última milla: **ingesta de datos en tiempo real vía API**, **optimización de inventario y puntos de reposición**, **predicción de demanda/capacidad** y **evaluación de retorno de inversión (CAPEX/OPEX/Payback)**.
 
